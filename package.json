@@ -37,10 +37,10 @@
         "prepack": "npm run build"
     },
     "devDependencies": {
-        "@biomejs/biome": "^2.6.8",
-        "@vitest/coverage-v8": "^5.1.1",
-        "tsdown": "^0.23.7",
-        "typescript": "^7.0.2",
+        "@biomejs/biome": "^2.6.12",
+        "@vitest/coverage-v8": "^5.1.2",
+        "tsdown": "^0.23.13",
+        "typescript": "^7.1.2",
         "vitest": "^5.1.1"
     }
 }
